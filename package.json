@@ -25,7 +25,7 @@
   },
   "license": "MIT",
   "publishConfig": {
-    "access": "public"
+    "access": "restricted"
   },
   "scripts": {
     "start": "dumi dev",
