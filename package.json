@@ -1,6 +1,6 @@
 {
-  "name": "@bigbinary/neeto-datepicker",
-  "version": "1.0.4",
+  "name": "@neetohq/neeto-datepicker",
+  "version": "9.0.0",
   "description": "React date & time picker",
   "keywords": [
     "react",
@@ -15,15 +15,18 @@
     "es",
     "lib"
   ],
-  "homepage": "https://react-component.github.io/picker",
+  "homepage": "https://github.com/neetozone/neeto-datepicker",
   "repository": {
     "type": "git",
-    "url": "git@github.com:bigbinary/neeto-datepicker.git"
+    "url": "git@github.com:neetozone/neeto-datepicker.git"
   },
   "bugs": {
-    "url": "http://github.com/bigbinary/neeto-datepicker/issues"
+    "url": "https://github.com/neetozone/neeto-datepicker/issues"
   },
   "license": "MIT",
+  "publishConfig": {
+    "access": "restricted"
+  },
   "scripts": {
     "start": "dumi dev",
     "build": "dumi build",
